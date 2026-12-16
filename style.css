@@ -86,7 +86,6 @@ p { margin: 0; }
 
 .site-nav a:hover { color: var(--saffron); }
 
-.site-nav .nav-linkedin { color: var(--saffron); font-weight: 600; }
 
 /* Hero */
 .hero {
@@ -267,8 +266,8 @@ h2 {
     display: flex;
     flex-direction: column;
     gap: 48px;
-    padding-top: 88px;
-    padding-bottom: 88px;
+    padding-top: 64px;
+    padding-bottom: 64px;
 }
 
 .books-head { display: flex; flex-direction: column; gap: 14px; max-width: 640px; }
@@ -355,3 +354,65 @@ a:focus-visible { outline: 2px solid var(--saffron); outline-offset: 4px; }
     html { scroll-behavior: auto; }
     .btn { transition: none; }
 }
+
+/* Home: notebook, latest issue, footer */
+.site-nav a.on{color:var(--malai)}
+
+.actions .textlink{align-self:center;color:var(--muted);font-size:15px;font-weight:500;text-decoration:none}
+
+.actions .textlink:hover{color:var(--saffron)}
+
+.nb{padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(56px,8vw,112px)}
+
+.nb-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;margin-bottom:32px}
+
+.nb-head h2{font-size:clamp(28px,3.6vw,40px)}
+
+.nb-head a{font-weight:600;text-decoration:none}
+
+.nb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+
+.nb-card{border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:14px}
+
+.nb-card .num{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--saffron)}
+
+.nb-card p{font-size:18px;line-height:1.55;color:#eadfcb}
+
+.issue-band{padding-bottom:clamp(56px,8vw,104px)}
+
+.issue-wide{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;border-radius:24px;padding:clamp(24px,4vw,44px);text-decoration:none;color:var(--malai)}
+
+.issue-wide .t{font-size:clamp(24px,3vw,34px);font-weight:700;margin-top:8px}
+
+.foot2{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;padding-top:56px;padding-bottom:48px;border-top:1px solid var(--coffee-light);margin-top:0}
+
+.foot2 .ask{font-size:20px;font-weight:600}
+
+.foot2 .ask a{text-decoration:none}
+
+.foot2 nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
+
+.foot2 nav a{color:var(--muted);text-decoration:none}
+
+.foot2 small{width:100%;color:var(--muted-2);font-size:13px}
+
+
+/* About page */
+        .pf-hero { display: flex; align-items: center; gap: clamp(24px, 5vw, 56px); padding-top: clamp(24px, 6vw, 72px); padding-bottom: clamp(40px, 7vw, 88px); }
+        .pf-photo { flex: 0 0 auto; width: clamp(112px, 18vw, 168px); aspect-ratio: 1; border-radius: 50%; overflow: hidden; margin: 0; }
+        .pf-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; }
+        .pf-hero h1 { font-size: clamp(40px, 7vw, 72px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; }
+        .pf-hero .pf-line { margin-top: 14px; font-size: clamp(17px, 2.2vw, 21px); color: var(--muted); }
+        .pf-hero .pf-line em { font-style: normal; color: var(--saffron); }
+        .notes { display: grid; gap: clamp(20px, 3vw, 32px); padding-bottom: clamp(56px, 8vw, 104px); }
+        .note { border-radius: 24px; padding: clamp(24px, 4vw, 44px); max-width: 820px; }
+        .note:nth-child(even) { margin-left: auto; }
+        .note p { font-size: clamp(18px, 2.3vw, 23px); line-height: 1.55; color: #eadfcb; }
+        .note .num { display: block; margin-bottom: 14px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: var(--saffron); }
+        .pf-work { display: flex; flex-wrap: wrap; gap: 24px 48px; justify-content: space-between; align-items: center; padding-top: clamp(40px, 6vw, 72px); padding-bottom: clamp(40px, 6vw, 72px); }
+        .pf-work ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; font-size: 18px; line-height: 1.5; }
+        .pf-work a { color: var(--coffee); font-weight: 600; text-decoration-color: var(--turmeric); text-underline-offset: 4px; }
+        .pf-close { text-align: center; padding-top: clamp(56px, 8vw, 104px); padding-bottom: clamp(56px, 8vw, 104px); }
+        .pf-close p { font-size: clamp(22px, 3vw, 30px); font-weight: 600; margin-bottom: 28px; }
+        @media (max-width: 600px) { .pf-hero { flex-direction: column; align-items: flex-start; } }
+    
