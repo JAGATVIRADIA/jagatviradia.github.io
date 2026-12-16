@@ -86,6 +86,8 @@ p { margin: 0; }
 
 .site-nav a:hover { color: var(--saffron); }
 
+.site-nav .nav-linkedin { color: var(--saffron); font-weight: 600; }
+
 /* Hero */
 .hero {
     display: flex;
